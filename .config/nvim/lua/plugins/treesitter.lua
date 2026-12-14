@@ -15,6 +15,7 @@ require('nvim-treesitter').install({
   'rust',
   'sql',
   'terraform',
+  'toml',
   'tsx',
   'typescript',
   'vim',

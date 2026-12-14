@@ -3,7 +3,8 @@ local default_wiki = { { path = "~/vimwiki/" } }
 
 local wikis_by_host = {
   ["rocky"] = {
-    { path = "~/Code/wiki/" }
+    { path = "~/Code/wiki/" },
+    { path = "~/Code/commonplace/" }
   },
   ["garfield-solutions"] = {
     { path = "~/apps/wiki/database/" }, 
