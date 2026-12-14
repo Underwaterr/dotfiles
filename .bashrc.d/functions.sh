@@ -21,12 +21,6 @@ lazy() {
   git push origin main
 }
 
-sync() {
-  git add -A;
-  git commit --allow-empty-message -m "";
-  git push origin main
-}
-
 morning() {
   TZ=America/New_York
   local file="$HOME/apps/wiki/morning-pages/$(date +%Y-%m-%d).wiki"

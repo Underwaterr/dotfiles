@@ -1,11 +1,5 @@
 # Aliases
 
-# CD Changer
-alias ..="cd .."
-alias ...="cd ../.."
-alias ....="cd ../../.."
-alias .....="cd ../../../.."
-
 # Vim stuff
 alias v="nvim"
 alias vim="nvim"
