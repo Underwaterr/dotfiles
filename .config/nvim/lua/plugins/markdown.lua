@@ -1,9 +1,10 @@
 require("render-markdown").setup({
   file_types = { 'markdown', 'vimwiki' },
   heading = {
-    sign = false,
-    width = 'block',
-    position = 'inline'
+    enabled = false
+    --sign = false,
+    --width = 'block',
+    --position = 'inline'
   },
   pipe_table = {
     border_enabled = true,
@@ -11,4 +12,13 @@ require("render-markdown").setup({
   },
   bullet = { enabled = false },
   anti_conceal = { enabled = true }
+  code = {
+    conceal_delimiters = false,
+    sign = false,
+    style='full',
+    width='block',
+    border='thick',
+    disable_background = true,
+    highlight_border = false
+  }
 })

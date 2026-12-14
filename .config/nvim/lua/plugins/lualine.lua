@@ -1,12 +1,13 @@
 local mode_map = {
-	['NORMAL'] 		= '🌙',
-	['INSERT'] 		= '🧚',
-	['REPLACE'] 	= '💁',
-	['VISUAL'] 		= '👓',
-	['V-LINE'] 		= '🕶️',
-	['V-BLOCK'] 	= '🥽',
-	['COMMAND'] 	= '✨',
-	['TERMINAL'] 	= '🧠',
+	['NORMAL']   = '🌙',
+	['INSERT']   = '🧚',
+	['REPLACE']  = '💁',
+	['VISUAL']   = '👓',
+	['V-LINE']   = '🕶️',
+	['V-BLOCK']  = '🥽',
+	['COMMAND']  = '✨',
+	['TERMINAL'] = '🧠',
+	['O-PENDING'] = '🤔',
 }
 
 require('lualine').setup({

@@ -14,6 +14,7 @@ require('mason-tool-installer').setup({
     'terraform-ls',
     'tree-sitter-cli',
     'tsc',
-    'vue-language-server'
+    'vue-language-server',
+    'vtsls' -- this is exclusively for Vue to have TypeScript support
   }
 })

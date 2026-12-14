@@ -20,9 +20,12 @@ require('lsp.pug')
 require('lsp.python')
 require('lsp.ruby')
 require('lsp.terraform')
+require('lsp.toml')
 require('lsp.typescript')
 require('lsp.vue')
 
 require('diagnostics')
 require('filetypes')
---require('trash')
+
+require('commands.trash')
+require('commands.yank')
