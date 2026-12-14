@@ -9,5 +9,6 @@ require("render-markdown").setup({
     border_enabled = true,
     style = 'none'
   },
-  bullet = { enabled = false }
+  bullet = { enabled = false },
+  anti_conceal = { enabled = true }
 })
