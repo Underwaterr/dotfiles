@@ -110,3 +110,47 @@ yank() {
     fi
     cat -- "$@" | kitten clipboard
 }
+
+
+_confirm() {
+    local reply
+    read -r -p "$1 [y/N] " reply
+    [[ $reply == [Yy]* ]]
+}
+
+# Zip up a file or directory
+tzip() {
+    if [ $# -ne 1 ] || [ ! -e "$1" ]; then
+        echo "usage: targz <directory or file>" >&2
+        return 1
+    fi
+    local src="${1%/}"
+    local out="$src.tar.gz"
+
+    # don't overwrite without permission!
+    if [ -e "$out" ]; then
+        _confirm "$out already exists. Overwrite?" || return 1
+    fi
+    tar -czf "$out" -C "$(dirname "$src")" "$(basename "$src")"
+}
+
+# Unzip said file or directory
+tunzip() {
+    if [ $# -ne 1 ] || [ ! -f "$1" ]; then
+        echo "usage: untargz <file.tar.gz>" >&2
+        return 1
+    fi
+
+    # don't overwrite without permission!
+    local conflicts
+    conflicts=$(tar -tzf "$1" | while IFS= read -r path; do
+        if [[ $path != */ && -e $path ]]; then printf '%s\n' "$path"; fi
+    done)
+    if [ -n "$conflicts" ]; then
+        printf 'These files already exist:\n%s\n' "$conflicts"
+        _confirm "Overwrite them?" || return 1
+        tar -xzf "$1"
+    else
+        tar -xzkf "$1"
+    fi
+}
