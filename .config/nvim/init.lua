@@ -13,6 +13,7 @@ require('plugins.vimwiki')      -- wiki
 
 require('lsp.antlers')
 require('lsp.astro')
+require('lsp.bash')
 require('lsp.jinja')
 require('lsp.lua')
 require('lsp.postgres')
